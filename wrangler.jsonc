@@ -24,7 +24,7 @@
   "kv_namespaces": [
     {
       "binding": "KV",
-      "id": "ffc4f6239051435a8ac9fb56d769def6" // IMPORTANT: Change this to your KV namespace ID
+      "id": "2573f8b49d034fb2b3bc071e7f046518" // IMPORTANT: Change this to your KV namespace ID
     }
   ]
 }
